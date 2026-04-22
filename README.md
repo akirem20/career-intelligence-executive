@@ -5,7 +5,7 @@ using QLoRA. Acts as a personal Career Intelligence Executive — aligning ML/AI
 with top roles at Google DeepMind, Anthropic, NVIDIA, Meta, and Microsoft.
 
 ## Structure
-#career-intelligence-executive/ ├── src/ │ ├── train.py # BRAIN + TRAIN classes │ └── inference.py # Model loading and generation ├── data/ │ └── data.jsonl # Fine-tuning dataset ├── requirements.txt └── README.md
+career-intelligence-executive/ │ ├── src/ │ ├── train.py │ └── inference.py │ ├── data/ │ └── data.jsonl │ ├── requirements.txt └── README.md
 
 ## How It Works
 1. BRAIN loads Phi-3-mini in 4-bit NF4 quantization (QLoRA)
